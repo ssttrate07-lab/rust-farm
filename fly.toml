@@ -1,0 +1,10 @@
+# Example Fly.toml for fly.io
+app = "rust-clan-farm-tracker"
+
+[[services]]
+  internal_port = 8080
+  protocol = "tcp"
+
+  [[services.ports]]
+    handlers = ["http"]
+    port = 80
